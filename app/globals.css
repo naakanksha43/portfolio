@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0a0a0a;
+  --surface: #141414;
+  --surface-2: #1a1a1a;
+  --text: #e4e4e7;
+  --text-secondary: #a1a1aa;
+  --border: #27272a;
+  --accent: #f472b6;
+  --teal: #2dd4bf;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.bg-bg {
+  background-color: var(--bg);
+}
+
+.bg-surface {
+  background-color: var(--surface);
+}
+
+.bg-surface-2 {
+  background-color: var(--surface-2);
+}
+
+.text-text {
+  color: var(--text);
+}
+
+.text-text-secondary {
+  color: var(--text-secondary);
+}
+
+.border-border {
+  border-color: var(--border);
+}
+
+.bg-accent {
+  background-color: var(--accent);
+}
+
+.bg-teal {
+  background-color: var(--teal);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.font-display {
+  font-family: system-ui, -apple-system, sans-serif;
+}
